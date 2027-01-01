@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<!-- © Văn Quý. Giữ mọi quyền. Không sao chép giao diện, chuyển động, hình ảnh hay mã nguồn của trang này. -->
+<meta name="copyright" content="© Văn Quý">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portfolio Văn Quý</title>
+<link rel="artifact-thumbnail" href="img/thumb.jpg">
+<meta property="og:title" content="Portfolio Văn Quý — Graphic Designer">
+<meta property="og:description" content="Thiết kế hình ảnh Bất Động Sản, Bao Bì và In Ấn, Social Media, sàn TMĐT, Video và Motion Basic.">
+<meta property="og:image" content="img/thumb.jpg">
+<meta name="description" content="Portfolio Văn Quý — Graphic Designer: Bất Động Sản, Bao Bì và In Ấn, Social Media, sàn TMĐT, Video và Motion Basic.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Web portfolio cá nhân của graphic designer Văn Quý. Người xem kéo thẻ đeo treo dây, mở tủ kính lấy từng cuốn sách dự án, xem bảng ghim CV, thẻ liên hệ có mã QR và chơi với mascot Bin. Nền trắng với các mảng kính cam, vàng, xanh dương.">
+<link rel="stylesheet" href="style.css">
+<script>try { if (localStorage.getItem("vq-nen") === "toi") document.documentElement.classList.add("toi"); if (localStorage.getItem("vq-ngu") === "en") document.documentElement.lang = "en"; } catch {}</script>
+</head>
+<body>
+<div id="nen" aria-hidden="true"><canvas id="nen1"></canvas><canvas id="nen2"></canvas></div>
+
+<header id="dau">
+  <div class="dau-trai"><a class="logo" href="#trang-chu" aria-label="Trang chủ"><b>Văn</b><i>Quý</i></a></div>
+  <button id="nutMenu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu">
+    <a href="#portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM8 6h4v14H8zM13 7l4-1 3 13-4 1z"/></svg>Portfolio</a><a href="#cv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h5"/></svg>CV</a><a href="#lien-he"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Liên hệ</a><a href="#tro-ly"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M5 10c3 0 5-2 6-5 2 3 5 5 8 5M9.500 14v.01M14.500 14v.01M10 17c1.300 1 2.700 1 4 0"/></svg>Trợ lý Bin</a>
+  </nav>
+</header>
+
+<main>
+<section class="trang" id="p-trang-chu">
+  <div class="tc-trai"><p id="tcNghe"></p><p id="tcGioi"></p>
+  <div class="tc-phai"><a class="nut dam" href="#portfolio">Xem portfolio</a><a class="nut" href="#lien-he">Liên hệ</a></div></div>
+  <h1 id="tenTo"></h1>
+  <div id="treoTc" class="treo"></div>
+</section>
+
+<section class="trang" id="p-portfolio">
+  <h1 class="pf-to">Portfolio</h1>
+  <div id="cheTu">
+    <div id="tu">
+      <div id="ke"></div>
+      <div id="cua"><button class="canh trai" tabindex="-1" aria-hidden="true"></button><button class="canh phai" tabindex="-1" aria-hidden="true"></button></div>
+    </div>
+    <div class="tu-chu">
+      <div><h2 id="tuTen"></h2><p id="tuMo"></p></div>
+      <div class="hang"><button class="nut tron" id="tLui" aria-label="Cuốn trước">←</button><button class="nut tron" id="tToi" aria-label="Cuốn sau">→</button><a class="nut dam" id="tXem" href="#portfolio">Xem dự án</a><button class="nut" id="num">Mở tủ</button><button class="nut" data-che="nhanh">Xem nhanh</button></div>
+    </div>
+  </div>
+  <div id="cheNhanh" hidden>
+    <div class="hang giua"><p>Toàn bộ dự án trên một trang. Bấm vào bìa để xem chi tiết.</p><button class="nut dam" data-che="tu">Về tủ sách</button></div>
+    <div id="luoi"></div>
+  </div>
+</section>
+
+<section class="trang" id="p-cv">
+  <div class="cv-dau"><h1>Bảng ghim <i>của Quý</i></h1><button class="nut" id="xemCv">Xem CV gốc</button></div>
+  <div id="bang"></div>
+</section>
+
+<section class="trang" id="p-lien-he">
+  <div class="lh-dau"><h1>Cùng làm <i>điều hay</i></h1><p id="lhMeo">Quét chuột qua thẻ để lật, hoặc cầm kéo.</p></div>
+  <div id="treoLh" class="treo"></div>
+  <p class="lh-cuoi">Email: <b id="lhMail"></b> <button class="nut" id="chepMail">Chép email</button></p>
+</section>
+
+<section class="trang" id="p-tro-ly">
+  <div class="tl-khung">
+    <div class="tl-trai"><h1>Góc của <i>Bin</i></h1><div id="tlMuc" role="tablist"></div></div>
+    <div class="tl-giua">
+      <p id="tlNoi" aria-live="polite">Bin xin chào! Đổi kiểu cho mình đi.</p>
+      <div id="tlHinh"></div>
+      <div class="hang"><button class="nut" id="tlNgau">Ngẫu nhiên</button><button class="nut" id="tl3d">Bin 3D</button><button class="nut dam" id="tlLuu">Lưu kiểu này</button></div>
+    </div>
+    <div class="tl-phai"><div id="tlChon"></div></div>
+  </div>
+  <div class="tl-hoi"><h2>Hỏi Bin</h2><div id="tlHoi" class="hang"></div></div>
+</section>
+
+<section class="trang" id="p-du-an"><div id="daRuot"></div></section>
+</main>
+
+<div id="nutGoc"><button id="nutNen" aria-pressed="false" aria-label="Giao diện tối" title="Giao diện tối"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="khuyet"><rect width="24" height="24" fill="#fff"/><circle class="che" cx="26" cy="2" r="7" fill="#000"/></mask><circle class="than" cx="12" cy="12" r="5" mask="url(#khuyet)"/><g class="tia"><path d="M12 1.500v2.500M12 20v2.500M1.500 12H4M20 12h2.500M4.600 4.600l1.700 1.700M17.700 17.700l1.700 1.700M4.600 19.400l1.700-1.700M17.700 6.300l1.700-1.700"/></g></svg></button><button id="nutNgu" title="English" aria-label="View in English">EN</button></div>
+<button id="nutLen" aria-label="Lên đầu trang" title="Lên đầu trang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg></button>
+<div id="bin"><p id="binNoi" aria-live="polite"></p><button id="binNut" data-mat="thuong" aria-label="Nói chuyện với Bin"><span class="bn-nen" aria-hidden="true"><i></i><i></i><i></i><i></i></span><img alt="" src="img/bin-front.webp"><canvas aria-hidden="true"></canvas></button></div>
+<div id="man" aria-hidden="true"><p></p></div>
+<dialog id="hopVid"><button class="nut dam" id="dongVid">Đóng</button><video controls playsinline preload="none"></video></dialog>
+<dialog id="hopAnh"><button class="nut dam" id="dongAnh">Đóng</button><img alt=""><span id="anhSo" hidden></span></dialog>
+
+<noscript>© Văn Quý. Trang này cần JavaScript.</noscript>
+<script src="js/vq.js"></script>
+</body>
+</html>
